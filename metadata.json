@@ -1,0 +1,7 @@
+{
+  "name": "InternLog Pro",
+  "description": "A high-performance internship management tool that uses AI to transform daily task notes into professional logbook entries, provides skill gap analysis, and generates weekly progress reports.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
